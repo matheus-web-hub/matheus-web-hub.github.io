@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eunices Matheus | Informática y Proyectos</title>
+  <meta name="description" content="Sitio web oficial de Eunices Matheus. Estudiante de informática: páginas, proyectos y publicaciones.">
+  <style>
+    :root {
+      --fondo-1: #fff6ee;      /* Crema cálido */
+      --fondo-2: #fce8df;      /* Durazno muy suave */
+      --tarjeta: #ffffff;
+      --texto: #5a423a;        /* Marrón cálido suave */
+      --subtexto: #8c7067;
+      --acento: #e09f87;       /* Terracota pastel */
+      --acento-hover: #d1866b;
+      --borde: #f3dfd5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, var(--fondo-1) 0%, var(--fondo-2) 100%);
+      color: var(--texto);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+    }
+
+    .tarjeta {
+      width: 100%;
+      max-width: 440px;
+      background: var(--tarjeta);
+      padding: 40px 30px;
+      border-radius: 24px;
+      border: 1px solid var(--borde);
+      box-shadow: 0 12px 32px rgba(186, 134, 114, 0.14);
+      text-align: center;
+    }
+
+    .avatar {
+      width: 82px;
+      height: 82px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f6d1c1, #e8a598);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      font-weight: 700;
+      color: white;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    .subtitulo {
+      font-size: 14px;
+      color: var(--subtexto);
+      margin-bottom: 28px;
+      line-height: 1.5;
+    }
+
+    .enlaces {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    a.boton {
+      display: block;
+      padding: 15px 18px;
+      background: var(--acento);
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 15px;
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 4px 12px rgba(224, 159, 135, 0.35);
+    }
+
+    a.boton:hover {
+      background: var(--acento-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(209, 134, 107, 0.4);
+    }
+
+    a.boton.secundario {
+      background: #fdf2ec;
+      color: var(--texto);
+      border: 1px solid var(--borde);
+      box-shadow: none;
+    }
+
+    a.boton.secundario:hover {
+      background: #fae5da;
+    }
+
+    footer {
+      margin-top: 28px;
+      font-size: 12px;
+      color: #a68b81;
+    }
+  </style>
+</head>
+<body>
+  <div class="tarjeta">
+    <div class="avatar">EM</div>
+    <h1>Eunices Matheus</h1>
+    <p class="subtitulo">Estudiante de Informática<br>Mis páginas, proyectos y experimentos web</p>
+
+    <div class="enlaces">
+      <a class="boton" href="#">Próximamente: Mi primer proyecto</a>
+      <a class="boton secundario" href="#">Sobre mí</a>
+    </div>
+
+    <footer>© 2026 Eunices Matheus</footer>
+  </div>
+</body>
+</html>
